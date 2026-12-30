@@ -29,7 +29,7 @@ Its pinned ONNX weights are downloaded from Hugging Face only when local draftin
 and are cached by the browser.
 
 The root lockfile applies security overrides for Transformers.js's Node-only transitive
-packages (`onnxruntime-node@1.29.0` and `sharp@0.35.4`; `adm-zip@0.6.0` is resolved below
+packages (`onnxruntime-node@1.29.0` and `sharp@0.35.5`; `adm-zip@0.6.3` is resolved below
 onnxruntime-node). These packages are not imported by the browser export, but the overrides
 keep the installed production graph on fixed versions for auditability.
 
