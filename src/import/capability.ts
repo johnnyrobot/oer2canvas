@@ -1,7 +1,7 @@
 import type { ImportedFormat } from './types'
 import type { ParserKind, ParserProbeOptions, ParserProbeResult } from './parsers/probe'
 
-export type DocumentCapabilityStatus = 'enabled' | 'probe-only'
+type DocumentCapabilityStatus = 'enabled' | 'probe-only'
 
 export interface DocumentFormatCapability {
   format: ImportedFormat
@@ -418,8 +418,6 @@ export const TEXT_CONTENT_FILE_ACCEPT = DOCUMENT_FORMAT_CAPABILITIES
   .filter((entry) => entry.status === 'enabled' && entry.parser === 'native')
   .flatMap((entry) => [...entry.extensions, ...entry.mediaTypes])
   .join(',')
-const docx = DOCUMENT_FORMAT_CAPABILITIES.find((entry) => entry.format === 'docx')!
-export const DOCX_FILE_ACCEPT = [...docx.extensions, ...docx.mediaTypes].join(',')
 
 export const ENABLED_ANYDOC_CAPABILITIES = DOCUMENT_FORMAT_CAPABILITIES.filter(
   (entry) => entry.status === 'enabled' && entry.parser === 'anydoc',
@@ -443,7 +441,7 @@ export const STRUCTURED_DOCUMENT_FORMAT_SUMMARY = [
  * which formats `importStructuredDocument` itself handles — and its answer
  * appears in that function's refusal message, which must not offer PDF.
  */
-export const IMPORTABLE_DOCUMENT_CAPABILITIES = DOCUMENT_FORMAT_CAPABILITIES.filter(
+const IMPORTABLE_DOCUMENT_CAPABILITIES = DOCUMENT_FORMAT_CAPABILITIES.filter(
   (entry) => entry.status === 'enabled' && entry.parser !== 'native',
 )
 export const DOCUMENT_FILE_ACCEPT = IMPORTABLE_DOCUMENT_CAPABILITIES

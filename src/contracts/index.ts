@@ -2,7 +2,6 @@ import type { AllowlistResult, IssueSet } from '../engine/gate'
 
 export type {
   Severity, AuditIssue, IssueSet, AllowlistResult,
-  GateDeps, Conformance, GateResult,
 } from '../engine/gate'
 
 /** WCAG text-size class. "large" = >=18pt, or >=14pt bold. */

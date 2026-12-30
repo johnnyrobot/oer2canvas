@@ -33,7 +33,7 @@ export interface IdeaRecompileDeps {
   audit: (html: string) => Promise<GateResult>
 }
 
-export const defaultIdeaRecompileDeps: IdeaRecompileDeps = {
+const defaultIdeaRecompileDeps: IdeaRecompileDeps = {
   recompile: (chapter, ids, opts) => recompileSections(chapter, ids, opts),
   // The full gate, as the queue runs it: `auditSection` repairs through the
   // allowlist and audits the repaired bytes, and `gate.html` is what renders.

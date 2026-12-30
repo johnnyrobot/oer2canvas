@@ -21,7 +21,7 @@
 /** `<!-- Page 7 -->` on its own line, the exact form the module emits. */
 const PAGE_MARKER = /^<!-- Page (\d+) -->[ \t]*$/gm
 
-export interface PdfPageSlice {
+interface PdfPageSlice {
   /** 1-indexed, READ from the marker. A page that produced no text has none. */
   page: number
   markdown: string

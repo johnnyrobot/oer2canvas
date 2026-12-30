@@ -13,7 +13,7 @@ export interface ParserProbeProgress {
   initializationMs?: number
 }
 
-export interface ParserProbeCounts {
+interface ParserProbeCounts {
   blocks: number
   headings: number
   tables: number

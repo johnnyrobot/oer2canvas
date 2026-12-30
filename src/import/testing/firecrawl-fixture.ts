@@ -58,7 +58,7 @@ The pigment involved is [chlorophyll](/wiki/Chlorophyll), which absorbs light.
 The products are sugars and oxygen.
 `
 
-export const FIRECRAWL_FIXTURES = {
+const FIRECRAWL_FIXTURES = {
   article: {
     status: 200,
     body: { success: true, data: { markdown: ARTICLE_MARKDOWN, metadata: articleMetadata } },

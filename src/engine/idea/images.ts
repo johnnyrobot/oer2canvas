@@ -32,7 +32,7 @@ export interface ImageSummary {
   noAlt: number
 }
 
-export const PEOPLE_NOUNS: readonly string[] = [
+const PEOPLE_NOUNS: readonly string[] = [
   'person', 'people', 'man', 'men', 'woman', 'women', 'boy', 'boys', 'girl', 'girls', 'child', 'children',
   'baby', 'infant', 'toddler', 'teen', 'teenager', 'adult', 'adults', 'student', 'students', 'teacher', 'teachers',
   'instructor', 'professor', 'worker', 'workers', 'nurse', 'nurses', 'doctor', 'doctors', 'physician', 'patient',

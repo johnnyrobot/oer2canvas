@@ -28,7 +28,7 @@ export interface ImageHit {
   sourcePageUrl: string
 }
 
-export interface SearchOpts {
+interface SearchOpts {
   licenses: readonly License[]
   page?: number
   signal?: AbortSignal

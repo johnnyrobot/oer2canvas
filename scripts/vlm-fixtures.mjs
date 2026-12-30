@@ -85,6 +85,6 @@ const specs = [
 
 export const VLM_FIXTURES = Object.freeze(specs.map(makeFixture))
 
-export function fixtureDataUrl(fixture) {
+function fixtureDataUrl(fixture) {
   return `data:image/svg+xml;base64,${Buffer.from(fixture.svg, 'utf8').toString('base64')}`
 }

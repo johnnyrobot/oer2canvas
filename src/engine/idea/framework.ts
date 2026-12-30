@@ -33,7 +33,7 @@
  */
 export type CategoryId = '7.1' | '7.2' | '7.3' | '7.4' | '7.5' | '7.6' | '7.7' | '7.8'
 
-export interface FrameworkElement {
+interface FrameworkElement {
   /** `<category>.<n>`, e.g. `7.6.3`. Ours; the document does not number its bullets. */
   id: string
   text: string
@@ -47,7 +47,7 @@ export interface RubricRow {
   inclusive: string
 }
 
-export interface FrameworkResource {
+interface FrameworkResource {
   label: string
   url: string
 }

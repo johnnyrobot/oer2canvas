@@ -1,5 +1,5 @@
 /** Keep benchmark/review candidates aligned with the Canvas 120-character fit. */
-export const CANVAS_ALT_TEXT_MAX_LENGTH = 120
+const CANVAS_ALT_TEXT_MAX_LENGTH = 120
 
 export function fitCanvasAltText(input) {
   if (input.length <= CANVAS_ALT_TEXT_MAX_LENGTH) return input

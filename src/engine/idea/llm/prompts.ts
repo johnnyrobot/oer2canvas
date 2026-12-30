@@ -48,7 +48,7 @@ const SYSTEM =
   "Do not guess anyone’s race, ethnicity, gender, age, or disability from a name or an image description; describe only what the text states. " +
   `Framework text is quoted from "${FRAMEWORK_ATTRIBUTION.title}" (CC BY 4.0); the shape of this task follows "${CROSSWALK_ATTRIBUTION.title}" (CC BY 4.0).`
 
-export function lens(c: CategoryId): string {
+function lens(c: CategoryId): string {
   const cat = categoryById(c)
   return `FRAMEWORK CATEGORY ${cat.id} ${cat.title}\nRestorative requirements: ${cat.restorative}\nElements for consideration:\n${cat.elements.map((e) => `- ${e.text}`).join('\n')}` +
     (cat.resources.length ? `\nResources you may name (do not fetch): ${cat.resources.map((r) => `${r.label} <${r.url}>`).join('; ')}` : '')
@@ -124,12 +124,12 @@ export function rubricPrompt(chapterTitle: string, sections: SectionInput[]): Ms
 }
 
 /** A chapter's sections as the rubric prompt sends them: text and image alt/captions. */
-export function sectionBody(sections: readonly SectionInput[]): string {
+function sectionBody(sections: readonly SectionInput[]): string {
   return sections.map((s) => `## ${s.sectionTitle}\n${s.text}\n\nImages: ${s.images.map((r) => `alt="${r.alt ?? '(none)'}" caption="${r.caption ?? ''}"`).join(' | ') || '(none)'}`).join('\n\n')
 }
 
 /** Every Rubric 1 row, quoted, so the model rates exactly what the assessor rates. */
-export function rubricRows(): string {
+function rubricRows(): string {
   return IDEA_FRAMEWORK.flatMap((c) => c.rows.map((r) =>
     `${r.id} (${c.rubricTitle}): Exclusive = "${r.exclusive}"; Emerging Inclusive = "${r.emerging}"; Inclusive = "${r.inclusive}"; Not Applicable = "${RUBRIC_NA_TEXT}"`,
   )).join('\n')

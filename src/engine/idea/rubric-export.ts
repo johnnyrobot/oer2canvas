@@ -44,7 +44,7 @@ export interface Rubric1Context {
 const NOT_RATED = 'Not rated'
 
 /** One applied text edit, as the appendix lists it. */
-export interface AppliedEditJson {
+interface AppliedEditJson {
   category: string
   section: string
   original: string
@@ -56,7 +56,7 @@ export interface AppliedEditJson {
 }
 
 /** One image added, as the appendix lists it. */
-export interface AddedImageJson {
+interface AddedImageJson {
   section: string
   alt: string
   caption: string

@@ -20,7 +20,7 @@ import type { CompiledChapter, CompiledSection } from '../../contracts/index'
  */
 
 /** A section that failed to compile emits nothing, so it can never become a page. */
-export function publishable(s: CompiledSection): boolean {
+function publishable(s: CompiledSection): boolean {
   return !s.error && s.html.length > 0
 }
 

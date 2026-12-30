@@ -13,13 +13,13 @@ export interface KeyValueStore {
   remove(key: string): Promise<void>
 }
 
-export interface Credentials {
+interface Credentials {
   baseUrl: string
   token: string
 }
 
 /** What comes back on load: the address may outlive the token, and usually does. */
-export interface StoredCredentials {
+interface StoredCredentials {
   baseUrl: string
   token?: string
 }

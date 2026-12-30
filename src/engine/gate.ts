@@ -36,7 +36,7 @@ export interface GateDeps {
   audit(html: string): Promise<IssueSet>
 }
 
-export interface Conformance {
+interface Conformance {
   passedChecks: boolean
   blockers: AuditIssue[]
   warnings: AuditIssue[]

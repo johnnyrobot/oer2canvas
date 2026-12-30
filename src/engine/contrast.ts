@@ -119,7 +119,7 @@ function parseRgb(input: string): Rgb {
 }
 
 /** Parse a CSS color string to sRGB 0–255. Alpha is ignored. Throws on anything invalid. */
-export function parseColor(input: string): Rgb {
+function parseColor(input: string): Rgb {
   if (typeof input !== 'string') throw new Error('Invalid color: expected a string');
   const raw = input.trim();
   if (raw === '') throw new Error('Invalid color: empty string');

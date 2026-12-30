@@ -28,7 +28,7 @@ export type PageStatus =
    */
   | { kind: 'unknown'; reason: 'not-loaded' | 'ambiguous' }
 
-export interface PlanPage {
+interface PlanPage {
   sectionId: string
   /** Page title as it would be created. */
   title: string
@@ -37,7 +37,7 @@ export interface PlanPage {
   status: PageStatus
 }
 
-export interface PlanGroup {
+interface PlanGroup {
   chapterTitle: string
   pages: PlanPage[]
   /** Sections that failed to compile, and so become no page at all. */

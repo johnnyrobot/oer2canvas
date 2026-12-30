@@ -70,7 +70,7 @@ export const EXTRACTOR_HEALTH_PATH = '/health'
  * The ceiling is the next minor, because a minor is the granularity at which
  * this vendor has moved these fields.
  */
-export const EXTRACTOR_SUPPORTED_VERSIONS = { minimum: [0, 9, 0], below: [0, 10, 0] } as const
+const EXTRACTOR_SUPPORTED_VERSIONS = { minimum: [0, 9, 0], below: [0, 10, 0] } as const
 
 /**
  * The client deadline.

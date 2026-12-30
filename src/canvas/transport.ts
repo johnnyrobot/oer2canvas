@@ -45,7 +45,7 @@ export function normalizeBaseUrl(raw: string): string {
  * this app did not create and cannot see. There is no version of "clean up
  * first" that is worth the run that cleans up the wrong thing.
  */
-export type CanvasMethod = 'GET' | 'POST' | 'PUT'
+type CanvasMethod = 'GET' | 'POST' | 'PUT'
 
 export interface TransportDeps {
   fetch: typeof globalThis.fetch

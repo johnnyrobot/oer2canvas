@@ -37,7 +37,7 @@ const EMF_BYTES = (() => {
  * lets a fixture reproduce that indentation deliberately, independent of the
  * run-joining and soft-break rules `break` and plain strings already cover.
  */
-export type PptxParagraphSegment =
+type PptxParagraphSegment =
   | string
   | { break: true }
   | { indent: true }
@@ -361,7 +361,7 @@ export interface PptxSlideSpec {
  * displays. A plain `text` writes an ordinary `a:r` run instead, which is what
  * a footer carries.
  */
-export interface PptxPlaceholderShape {
+interface PptxPlaceholderShape {
   /** `p:ph/@type` — `ftr`, `sldNum`, `dt`, `hdr`, `subTitle`, `body`, … */
   type: string
   text: string
@@ -1110,7 +1110,7 @@ const ODP_NS = {
  * a standalone paragraph — which is a failed strict-equality comparison, and
  * therefore published speaker notes.
  */
-export type OdpParagraphSegment =
+type OdpParagraphSegment =
   | string
   | { break: true }
   | { tab: true }
@@ -1375,7 +1375,7 @@ export interface OdpPageSpec {
  * `<number>` in a saved file, which is what a reader that does not recompute
  * fields would show.
  */
-export interface OdpChromeFrame {
+interface OdpChromeFrame {
   presentationClass: 'page-number' | 'footer' | 'date-time'
   text: string
   field?: 'page-number' | 'date' | 'time'
