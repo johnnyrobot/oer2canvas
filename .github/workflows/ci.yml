@@ -96,6 +96,7 @@ jobs:
         run: npm run test:artifacts
 
       - run: npm run build
+      - run: npm run check:budget
 
       # The point of this file. Serves the built bundle over loopback, stubs
       # every upstream request with the committed fixtures, and drives the real
