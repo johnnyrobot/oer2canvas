@@ -1,0 +1,14 @@
+{
+  "entry": [
+    "src/main.tsx",
+    "worker/relay.ts",
+    "src/import/workers/*.worker.ts",
+    "scripts/*.mjs"
+  ],
+  "ignore": ["src/no-node-globals.ts", "scripts/canvas-image-probes.d.mts"],
+  "ignoreBinaries": ["xmllint"],
+  "ignoreDependencies": ["sharp"],
+  "ignoreIssues": {
+    "src/sources/webbooks.ts": ["exports"]
+  }
+}
