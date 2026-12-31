@@ -13,7 +13,7 @@ import type { TextSize } from '../../contracts/index';
 export type AxeImpact = 'minor' | 'moderate' | 'serious' | 'critical';
 
 /** One failing/needs-review DOM node within an axe result (subset). */
-export interface AxeNode {
+interface AxeNode {
   html?: string;
   target?: ReadonlyArray<string>;
   failureSummary?: string;

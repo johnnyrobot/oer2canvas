@@ -10,9 +10,6 @@ import type { HumanDecisions, PublisherProfile } from './compile/context'
 import type { Chapter } from '../sources/types'
 import type { CompiledChapter, CompiledSection } from '../contracts/index'
 
-export { CANVAS_ALT_TEXT_MAX_LENGTH, altTextLength, fitCanvasAltText } from './alt-text'
-export { SELECTED_VLM_MODEL, VLM_MODELS, draftAltText } from './vlm'
-export { createBrowserVlmRuntime } from './vlm-runtime'
 
 /**
  * Layer 2's entry point, re-exported so the queue screen has one engine import.

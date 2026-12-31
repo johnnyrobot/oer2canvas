@@ -2,7 +2,7 @@ import type { Attribution, BookRef, Chapter, Section } from './types'
 
 type PressbooksKind = 'front-matter' | 'chapters' | 'back-matter'
 
-export interface WebBookSection {
+interface WebBookSection {
   id: string
   title: string
   url?: string

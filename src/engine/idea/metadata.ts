@@ -13,7 +13,7 @@
  */
 import type { Finder, IdeaFinding } from './findings'
 
-export type MetadataKind = 'heading' | 'glossary' | 'defined-term' | 'key-block' | 'proper-noun'
+type MetadataKind = 'heading' | 'glossary' | 'defined-term' | 'key-block' | 'proper-noun'
 
 export interface MetadataRow {
   sectionId: string
@@ -28,7 +28,7 @@ export interface MetadataRow {
  * Where publishers put the "this is what matters" blocks. A fixed list rather
  * than a `PublisherProfile` field because finders receive no profile.
  */
-export const KEY_BLOCK_SELECTOR = [
+const KEY_BLOCK_SELECTOR = [
   '.os-key-takeaways', '.key-takeaways', '.os-summary', '.summary', '.os-learning-objectives',
   '.learning-objectives', '.chapter-summary', '.key-concepts', '.os-glossary-container', '.glossary',
   '[data-type="key-takeaways"]', '[data-type="summary"]', '[data-type="learning-objectives"]',

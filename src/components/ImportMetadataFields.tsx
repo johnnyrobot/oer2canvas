@@ -24,7 +24,7 @@ const RIGHTS_LABELS: Readonly<Record<RightsAuthority, string>> = {
   'public-domain': 'It is in the public domain',
 }
 
-export const IMPORT_RIGHTS_OPTIONS = RIGHTS_AUTHORITIES.map((value) => ({
+const IMPORT_RIGHTS_OPTIONS = RIGHTS_AUTHORITIES.map((value) => ({
   value,
   label: RIGHTS_LABELS[value],
 }))

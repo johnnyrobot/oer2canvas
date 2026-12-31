@@ -8,7 +8,7 @@
  * not applied. Crossing boundaries would mean deciding which element the
  * replacement belongs to, and a wrong guess rewrites somebody's emphasis.
  */
-export const BLOCK_SELECTOR =
+const BLOCK_SELECTOR =
   'p, li, dd, dt, td, th, h2, h3, h4, h5, h6, blockquote, figcaption, .b2c-caption'
 
 /** Outermost blocks only: a <p> inside an <li> is part of the <li>'s text. */

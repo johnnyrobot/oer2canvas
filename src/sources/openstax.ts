@@ -17,7 +17,7 @@ import type { Attribution, BookRef, Chapter, Section } from './types'
 
 const DEFAULT_BASE_URL = 'https://openstax.org'
 
-export interface Release {
+interface Release {
   archiveUrl: string
   /** book uuid -> default version */
   versions: Record<string, string>
@@ -57,7 +57,7 @@ export interface BookToc {
   language?: string
 }
 
-export interface PageContent {
+interface PageContent {
   id: string
   title: string
   content: string

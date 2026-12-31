@@ -46,7 +46,7 @@ function columnLetter(index: number): string {
  * in row 1 turns `headerRows` off, an empty-string cell does too, and a missing
  * `<c>` is how Excel writes the first of those).
  */
-export type XlsxCell =
+type XlsxCell =
   | string
   | number
   | null
@@ -342,7 +342,7 @@ export async function buildXlsx(
   return writeZip(entries) as Promise<Uint8Array<ArrayBuffer>>
 }
 
-export interface OdsCell {
+interface OdsCell {
   value?: string | number
   /** Displayed text, when it differs from the stored value. */
   display?: string

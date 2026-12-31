@@ -14,8 +14,6 @@ import { normalizePinnedHttpsOrigin } from './worker/allowlist-hosts.js'
  * files; folding a third value into the Canvas mode would invent a coupling
  * that does not exist.
  */
-export type WebExtractionMode = 'firecrawl' | 'self-hosted-extractor'
-
 export function selfHostedExtractorOrigin(env: Record<string, string | undefined>): string {
   const mode = env.OER2CANVAS_WEB_EXTRACTION?.trim() || 'firecrawl'
   const raw = env.OER2CANVAS_SELF_HOSTED_EXTRACTOR_ORIGIN?.trim()

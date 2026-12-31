@@ -32,7 +32,7 @@ export interface QueueSessionDeps {
   audit: (html: string) => Promise<GateResult>
 }
 
-export const defaultDeps: QueueSessionDeps = {
+const defaultDeps: QueueSessionDeps = {
   async recompile(chapter, sectionIds, opts) {
     const sections = recompileSections(chapter, sectionIds, opts)
     // Repaired here rather than at render time, because `ChapterView`'s rule is
@@ -157,5 +157,3 @@ export function useQueueSession(
 
   return { session, answer, skip, revisit, jump, arrived }
 }
-
-export type { QueueSession }

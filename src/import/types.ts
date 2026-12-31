@@ -28,7 +28,7 @@ export interface ImportProvenance {
   rights: { authority: RightsAuthority; acknowledged: boolean }
 }
 
-export interface ImportedSection {
+interface ImportedSection {
   id: string
   title: string
   order: number
@@ -65,7 +65,7 @@ export interface ImportedWork {
   provenance: ImportProvenance
 }
 
-export type ImportFindingSeverity = 'warning' | 'blocker'
+type ImportFindingSeverity = 'warning' | 'blocker'
 
 export interface ImportFinding {
   code: string

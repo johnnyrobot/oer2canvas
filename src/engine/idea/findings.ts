@@ -14,9 +14,9 @@ import { findIdioms } from './idioms'
 import { findImages } from './images'
 import { findMetadata } from './metadata'
 
-export type FindingOrigin = 'rule' | 'draft'
+type FindingOrigin = 'rule' | 'draft'
 
-export interface RuleRef {
+interface RuleRef {
   id: string
   source: 'terms' | 'idiom' | 'inventory' | 'llm'
   note?: string

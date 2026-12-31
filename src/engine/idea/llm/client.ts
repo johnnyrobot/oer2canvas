@@ -21,7 +21,7 @@ export interface CompleteDeps {
   timeoutMs?: number
 }
 
-export const LLM_TIMEOUT_MS = 60_000
+const LLM_TIMEOUT_MS = 60_000
 export const BOOK_TIMEOUT_MS = 180_000
 
 export async function complete(

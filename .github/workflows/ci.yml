@@ -79,6 +79,7 @@ jobs:
       # this to a single `tsc --noEmit` would silently drop the node project.
       - name: Typecheck (app and node projects)
         run: npm run typecheck
+      - run: npm run check:unused
 
       - name: Tests (unit in jsdom, browser in headless Chromium)
         run: npx vitest run
@@ -96,6 +97,7 @@ jobs:
         run: npm run test:artifacts
 
       - run: npm run build
+      - run: npm run check:budget
 
       # The point of this file. Serves the built bundle over loopback, stubs
       # every upstream request with the committed fixtures, and drives the real

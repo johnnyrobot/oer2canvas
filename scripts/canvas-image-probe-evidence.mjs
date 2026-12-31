@@ -53,7 +53,7 @@ export const REQUIRED_DIMENSIONS = Object.freeze([
   'reexportImport',
 ])
 
-export const DIMENSION_TITLES = Object.freeze({
+const DIMENSION_TITLES = Object.freeze({
   import: 'Import status/warnings',
   storedHtml: 'Stored page HTML',
   rendered: 'Rendered images/alt',
@@ -286,7 +286,7 @@ function checkReexportImport(roundTrip) {
  * blanket raster support. A type passes only when every fixture of that type
  * decoded on every surface where it was measured.
  */
-export function mediaTypeOutcomes(variant) {
+function mediaTypeOutcomes(variant) {
   const surfaces = [
     ['source course', variant?.pages],
     ['destination course', variant?.shareCopy?.pages],

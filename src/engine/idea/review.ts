@@ -37,7 +37,7 @@ export const RATING_LABEL: Readonly<Record<Rating, string>> = {
 }
 export type ChecklistAnswer = 'yes' | 'no' | 'unsure' | 'skip'
 
-export interface Assessor {
+interface Assessor {
   name: string
   title: string
   college: string

@@ -23,7 +23,7 @@ import { resolveTargets } from './resolve'
  * have overwritten an instructor's own work is the single most expensive lie
  * this screen could tell.
  */
-export type PushOutcome = 'created' | 'updated' | 'unknown'
+type PushOutcome = 'created' | 'updated' | 'unknown'
 
 export interface PushedPage {
   slug: string

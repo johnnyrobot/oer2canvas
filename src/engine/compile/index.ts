@@ -6,7 +6,6 @@ import { createSink } from './sink'
 import { STEPS, type Step } from './steps/index'
 
 export type { Step } from './steps/index'
-export type { Sink } from './sink'
 
 /**
  * Compile one section: parse once, run every step over the same detached
