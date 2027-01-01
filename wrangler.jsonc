@@ -23,9 +23,10 @@
     "run_worker_first": ["/relay", "/healthz"]
   },
   // The relay is intentionally public for browser CORS. This in-Worker binding
-  // limits upstream use after an invocation starts. The zone WAF rule documented
-  // in OPERATIONS.md is the separate pre-invocation boundary that protects the
-  // account's Worker-request quota.
+  // limits upstream use after an invocation starts. The zone WAF rate-limiting
+  // rule on http.request.uri.path eq "/relay", per source IP, 20 requests per
+  // 10 seconds, block 10 seconds, is the separate pre-invocation boundary that
+  // protects the account's Worker-request quota.
   // Namespace IDs are account-local positive integers; 1001 is reserved for
   // this Worker and must not be reused by another rate-limit binding.
   "ratelimits": [

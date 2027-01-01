@@ -411,6 +411,8 @@ search words leave the browser; no key or account is involved.
 
 ## Project documents
 
+Documents cited in comments as `docs/...`, `.scratch/...` or `OPERATIONS.md` were removed in commit `3691419`; read one with `git show 3691419^:<path>`.
+
 - [Privacy notice](PRIVACY.md)
 - [Security policy](SECURITY.md)
 - [Accessibility statement](ACCESSIBILITY.md)
