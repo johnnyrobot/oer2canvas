@@ -52,8 +52,8 @@ export type PdfFixturePage = 'text' | 'text-and-figure' | 'scanned' | 'blank'
 /**
  * The same 16x16 JPEG as `RASTER_FIXTURES.jpeg`, inlined rather than imported.
  *
- * This module is loaded DIRECTLY BY NODE — `scripts/document-parser-fixtures.mjs`
- * and `scripts/smoke-dist.mjs` import it as `pdf-fixture.ts` — and Node's ESM
+ * This module is loaded DIRECTLY BY NODE — `scripts/smoke-dist.mjs` imports it
+ * as `pdf-fixture.ts` — and Node's ESM
  * resolver requires an explicit extension on a relative specifier, which
  * TypeScript rejects here without turning on `allowImportingTsExtensions` for
  * the whole project. `raster-fixtures.test.ts` pins these bytes to
@@ -91,8 +91,8 @@ function concatBytes(parts: readonly Uint8Array[]): Uint8Array<ArrayBuffer> {
  * corrupt every byte above 0x7f and produce a file the module cannot decode.
  *
  * `pdfFixture` deliberately does NOT route through here. Its exact bytes are
- * cited by `scripts/benchmark-document-parsers.mjs` and by the committed
- * benchmark evidence, so it is left untouched rather than refactored.
+ * cited by the committed benchmark evidence, so it is left untouched rather
+ * than refactored.
  */
 function assemblePdf(objects: readonly Uint8Array[], trailerExtra = ''): Uint8Array<ArrayBuffer> {
   const encoder = new TextEncoder()

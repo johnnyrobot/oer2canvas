@@ -17,7 +17,7 @@ test.each(Object.entries(PROBE_FILE))(
 test('the pdf fixture builder uses the same jpeg bytes as the shared raster fixture', () => {
   /*
    * `pdf-fixture.ts` inlines this JPEG rather than importing it, because Node
-   * loads that module directly (`scripts/document-parser-fixtures.mjs`) and its
+   * loads that module directly (`scripts/smoke-dist.mjs`) and its
    * ESM resolver needs an explicit extension that TypeScript will not accept
    * without `allowImportingTsExtensions` project-wide. This is what stops the
    * two copies drifting.
